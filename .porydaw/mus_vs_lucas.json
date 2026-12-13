@@ -9,14 +9,14 @@
         "laneHeights": {
             "cc:3:7": 45
         },
-        "pxPerBeat": 14.088379449389404,
-        "scrollPx": 237.21977218455743,
-        "scrollY": 669,
+        "pxPerBeat": 14.088379449389397,
+        "scrollPx": -67.16925740270796,
+        "scrollY": 646,
         "selectedTrack": 1,
         "splitter": [
-            690,
+            772,
             0,
-            150
+            68
         ],
         "tempoLane": false
     }

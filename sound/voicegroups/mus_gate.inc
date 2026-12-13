@@ -126,4 +126,4 @@ voice_group mus_gate
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_noise 60, 0, 0, 0, 1, 15, 7
-	voice_noise 60, 0, 0, 0, 1, 10, 1
+	voice_noise 60, 0, 0, 0, 4, 5, 0

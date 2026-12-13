@@ -282,7 +282,7 @@
 #define MUS_GSC_ROUTE38             351 // MUS_FIELD13          // Unused, likely a test track.
 #define MUS_CAUGHT                  352 // MUS_KACHI22
 #define MUS_VICTORY_WILD            353 // MUS_KACHI2
-#define MUS_VICTORY_GYM_LEADER      354 // MUS_KACHI3           // Also used in Frontier Brain victories.
+#define MUS_VICTORY_GYM_LEADER      354
 #define MUS_VICTORY_LEAGUE          355 // MUS_KACHI5
 #define MUS_C_COMM_CENTER           356 // MUS_PCC              // Unused, likely a test track.
 #define MUS_GSC_PEWTER              357 // MUS_NIBI             // Used in unused Contest Halls.
@@ -405,7 +405,7 @@
 #define MUS_VS_WILD                 474 // MUS_BATTLE27
 #define MUS_VS_AQUA_MAGMA           475 // MUS_BATTLE31
 #define MUS_VS_TRAINER              476
-#define MUS_VS_GYM_LEADER           477 // MUS_BATTLE32
+#define MUS_VS_GYM_LEADER           477
 #define MUS_VS_CHAMPION             478 // MUS_BATTLE33
 #define MUS_VS_REGI                 479 // MUS_BATTLE36
 #define MUS_VS_KYOGRE_GROUDON       480 // MUS_BATTLE34
@@ -550,6 +550,15 @@
 #define SE_WEIRD                    615
 #define SE_WEIRD_ABORT              616
 #define MUS_GREAT_PICTURE           617
+#define MUS_VS_LAST_POKEMON         618
+#define MUS_SANTANA_NIGHT           619
+#define MUS_SEQ_ROAD_C_D            620
+#define MUS_SEQ_ROAD_C_N            621
+#define MUS_ROUTE2_NIGHT            622
+#define MUS_ROUTE1_NIGHT            623
+#define MUS_NEVULOSA_TOWN_NIGHT     624
+#define MUS_OBLIVIOUS_WOODS         625
+#define MUS_POKE_CENTER_NIGHT       626
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

@@ -1229,7 +1229,22 @@ u16 GetLocationMusic(struct WarpData *warp)
     else if (IsInfiltratedWeatherInstitute(warp) == TRUE)
         return MUS_MT_CHIMNEY;
     else
-        return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
+        if (GetTimeOfDay() == TIME_NIGHT)
+            if (Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music == MUS_ROUTE1) {
+                return MUS_ROUTE1_NIGHT;   
+            } else if (Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music == MUS_SANTANA) {
+                return MUS_SANTANA_NIGHT;
+            } else if (Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music == MUS_ROUTE2) {
+                return MUS_ROUTE2_NIGHT;
+            } else if (Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music == MUS_NEVULOSA_TOWN) {
+                return MUS_NEVULOSA_TOWN_NIGHT;
+            } else if (Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music == MUS_POKE_CENTER) {
+                return MUS_POKE_CENTER_NIGHT;
+            } else {
+                return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
+            }
+        else
+            return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
 }
 
 u16 GetCurrLocationDefaultMusic(void)

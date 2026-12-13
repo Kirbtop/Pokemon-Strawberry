@@ -4,7 +4,8 @@
   "layout": "LAYOUT_ROUTE4",
   "music": "MUS_RG_ROUTE3",
   "region": "REGION_KANTO",
-  "region_map_section": "MAPSEC_ROUTE_4",
+   
+"region_map_section": "MAPSEC_ROUTE_4",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
   "map_type": "MAP_TYPE_ROUTE",

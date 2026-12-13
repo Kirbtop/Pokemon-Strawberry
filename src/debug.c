@@ -4263,7 +4263,16 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_ENCOUNTER_NURSE)          \
     X(MUS_GATE)                     \
     X(MUS_LOW_HP)                   \
-    X(MUS_GREAT_PICTURE)
+    X(MUS_GREAT_PICTURE)            \
+    X(MUS_VS_LAST_POKEMON)          \
+    X(MUS_SANTANA_NIGHT)            \
+    X(MUS_SEQ_ROAD_C_D)             \
+    X(MUS_SEQ_ROAD_C_N)             \
+    X(MUS_ROUTE2_NIGHT)             \
+    X(MUS_ROUTE1_NIGHT)             \
+    X(MUS_NEVULOSA_TOWN_NIGHT)      \
+    X(MUS_OBLIVIOUS_WOODS)          \
+    X(MUS_POKE_CENTER_NIGHT)
 
 #define SOUND_LIST_SE               \
     X(SE_USE_ITEM)                  \

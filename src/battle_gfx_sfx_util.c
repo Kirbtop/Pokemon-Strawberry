@@ -40,6 +40,8 @@ static void Task_ClearBitWhenBattleTableAnimDone(u8 taskId);
 static void Task_ClearBitWhenSpecialAnimDone(u8 taskId);
 static void ClearSpritesBattlerHealthboxAnimData(void);
 
+bool8 lowHpMusicActivate = FALSE;
+
 // const rom data
 static const struct CompressedSpriteSheet sSpriteSheet_SinglesPlayerHealthbox =
 {
@@ -1070,6 +1072,7 @@ void HandleLowHpMusicChange(struct Pokemon *mon, enum BattlerId battler)
                 if(gSaveBlock2Ptr->optionsLowHpStyle == 1) 
                 {
                     PlayBGM(MUS_LOW_HP);
+                    lowHpMusicActivate = TRUE;
                 } 
                 if(gSaveBlock2Ptr->optionsLowHpStyle == 0) 
                 {
@@ -1083,8 +1086,21 @@ void HandleLowHpMusicChange(struct Pokemon *mon, enum BattlerId battler)
         gBattleSpritesDataPtr->battlerData[battler].lowHpSong = 0;
         if (!IsDoubleBattle())
         {
-            m4aSongNumStop(SE_LOW_HEALTH);
-            return;
+            if((gSaveBlock2Ptr->optionsLowHpStyle == 1) && GetHPBarLevel(hp, maxHP) != HP_BAR_RED) 
+            {
+                m4aSongNumStop(MUS_LOW_HP);
+                if (lowHpMusicActivate == TRUE)
+                {
+                    PlayBGM(GetBattleBGM());
+                    lowHpMusicActivate = FALSE;
+                }
+                return;
+            } 
+            if(gSaveBlock2Ptr->optionsLowHpStyle == 0) 
+            {
+                m4aSongNumStop(SE_LOW_HEALTH);
+                return;
+            }
         }
         if (IsDoubleBattle() && !gBattleSpritesDataPtr->battlerData[BATTLE_PARTNER(battler)].lowHpSong)
         {

@@ -6,10 +6,10 @@
         "gridTriplet": false,
         "keyHeight": 12,
         "laneHeight": 48,
-        "pxPerBeat": 22.331665148797185,
-        "scrollPx": -17.354880778899954,
+        "pxPerBeat": 22.331665148797182,
+        "scrollPx": -107,
         "scrollY": 326,
-        "selectedTrack": 0,
+        "selectedTrack": 1,
         "splitter": [
             690,
             0,

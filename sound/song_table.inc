@@ -624,6 +624,15 @@ gSongTable::
 	song se_weird, MUSIC_PLAYER_SE1, 1
 	song se_weird_abort, MUSIC_PLAYER_SE1, 1
 	song mus_great_picture, MUSIC_PLAYER_BGM, 0
+	song mus_vs_last_pokemon, MUSIC_PLAYER_BGM, 0
+	song mus_santana_night, MUSIC_PLAYER_BGM, 0
+	song mus_seq_road_c_d, MUSIC_PLAYER_BGM, 0
+	song mus_seq_road_c_n, MUSIC_PLAYER_BGM, 0
+	song mus_route2_night, MUSIC_PLAYER_BGM, 0
+	song mus_route1_night, MUSIC_PLAYER_BGM, 0
+	song mus_nevulosa_town_night, MUSIC_PLAYER_BGM, 0
+	song mus_oblivious_woods, MUSIC_PLAYER_BGM, 0
+	song mus_poke_center_night, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:

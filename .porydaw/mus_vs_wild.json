@@ -12,14 +12,14 @@
         "gridTriplet": false,
         "keyHeight": 12.861281550435514,
         "laneHeight": 48,
-        "pxPerBeat": 9.831780386029937,
-        "scrollPx": 90.07936535020099,
-        "scrollY": 425.2440384557458,
-        "selectedTrack": 5,
+        "pxPerBeat": 4.788223644431644,
+        "scrollPx": -11.230827201555144,
+        "scrollY": 422.2440384557458,
+        "selectedTrack": 7,
         "splitter": [
-            690,
+            643,
             0,
-            150
+            197
         ],
         "tempoLane": false
     }
