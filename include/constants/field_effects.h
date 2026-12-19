@@ -87,6 +87,7 @@
 //Strawberry FLDEFF
 #define FLDEFF_AUTUMN_GRASS              82
 #define FLDEFF_AUTUMN_DANDELION          83
+#define FLDEFF_JUMP_AUTUMN_GRASS         84
 
 #define FLDEFFOBJ_SHADOW_S              0
 #define FLDEFFOBJ_SHADOW_M              1
@@ -137,6 +138,7 @@
 //Strawberry FLDEFFOBJ
 #define FLDEFFOBJ_AUTUMN_GRASS          46
 #define FLDEFFOBJ_AUTUMN_DANDELION      47
+#define FLDEFFOBJ_JUMP_AUTUMN_GRASS     48
 
 #define FLDEFF_PAL_TAG_CUT_GRASS          0x1000
 #define FLDEFF_PAL_TAG_SECRET_POWER_TREE  0x1003

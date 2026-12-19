@@ -2073,3 +2073,20 @@ void UpdateAutumnDandelionFieldEffect(struct Sprite *sprite)
     if (sprite->invisible || sprite->animEnded)
         FieldEffectStop(sprite, FLDEFF_AUTUMN_DANDELION);
 }
+
+u32 FldEff_JumpAutumnGrass(void)
+{
+    u8 spriteId;
+
+    SetSpritePosToOffsetMapCoords((s16 *)&gFieldEffectArguments[0], (s16 *)&gFieldEffectArguments[1], 8, 12);
+    spriteId = CreateSpriteAtEnd(gFieldEffectObjectTemplatePointers[FLDEFFOBJ_JUMP_AUTUMN_GRASS], gFieldEffectArguments[0], gFieldEffectArguments[1], 0);
+    if (spriteId != MAX_SPRITES)
+    {
+        struct Sprite *sprite = &gSprites[spriteId];
+        sprite->coordOffsetEnabled = TRUE;
+        sprite->oam.priority = gFieldEffectArguments[3];
+        sprite->sJumpElevation = gFieldEffectArguments[2];
+        sprite->sJumpFldEff = FLDEFF_JUMP_AUTUMN_GRASS;
+    }
+    return 0;
+}

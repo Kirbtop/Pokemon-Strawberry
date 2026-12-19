@@ -368,6 +368,7 @@ const u32 gFieldEffectObjectPic_AutumnDandelion[] = INCGFX_U32("graphics/field_e
 const u32 gObjectEventPic_Rosana[] = INCGFX_U32("graphics/object_events/pics/people/rosana.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Maple[] = INCGFX_U32("graphics/object_events/pics/people/maple.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Kaio[] = INCGFX_U32("graphics/object_events/pics/people/kaio.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gFieldEffectObjectPic_JumpAutumnGrass[] = INCGFX_U32("graphics/field_effects/pics/jump_tall_grass.png", ".4bpp", "-mwidth 2 -mheight 1");
 
 const u32 gObjectEventPic_DeoxysOld[] = INCGFX_U32("graphics/object_events/pics/pokemon_old/deoxys.png", ".4bpp", "-mwidth 4 -mheight 4");
 const u32 gObjectEventPic_MewOld[] = INCGFX_U32("graphics/object_events/pics/pokemon_old/mew.png", ".4bpp", "-mwidth 2 -mheight 4");

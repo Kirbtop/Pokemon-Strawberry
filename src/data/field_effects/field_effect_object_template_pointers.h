@@ -48,6 +48,7 @@ extern const struct SpriteTemplate gFieldEffectObjectTemplate_ORASDowsingMay;
 //Strawberry Template
 extern const struct SpriteTemplate gFieldEffectObjectTemplate_AutumnGrass;
 extern const struct SpriteTemplate gFieldEffectObjectTemplate_AutumnDandelion;
+extern const struct SpriteTemplate gFieldEffectObjectTemplate_JumpAutumnGrass;
 
 const struct SpriteTemplate *const gFieldEffectObjectTemplatePointers[] = {
     [FLDEFFOBJ_SHADOW_S]              = &gFieldEffectObjectTemplate_ShadowSmall,
@@ -98,4 +99,5 @@ const struct SpriteTemplate *const gFieldEffectObjectTemplatePointers[] = {
     [FLDEFFOBJ_SHINY_SPARKLE]         = &gFieldEffectObjectTemplate_ShinySparkle,
     [FLDEFFOBJ_AUTUMN_GRASS]          = &gFieldEffectObjectTemplate_AutumnGrass,
     [FLDEFFOBJ_AUTUMN_DANDELION]      = &gFieldEffectObjectTemplate_AutumnDandelion,
+    [FLDEFFOBJ_JUMP_AUTUMN_GRASS]     = &gFieldEffectObjectTemplate_JumpAutumnGrass,
 };

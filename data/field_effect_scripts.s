@@ -91,6 +91,7 @@ gFieldEffectScriptPointers::
 	@ Strawberry gFieldEffectScript
     .4byte gFieldEffectScript_AutumnGrass               @ FLDEFF_AUTUMN_GRASS
 	.4byte gFieldEffectScript_AutumnDandelion           @ FLDEFF_AUTUMN_DANDELION
+	.4byte gFieldEffectScript_JumpAutumnGrass           @ FLDEFF_AUTUMN_TALL_GRASS
 
 gFieldEffectScript_ExclamationMarkIcon1::
 	field_eff_callnative FldEff_ExclamationMarkIcon
@@ -430,4 +431,8 @@ gFieldEffectScript_AutumnGrass::
 
 gFieldEffectScript_AutumnDandelion::
 	field_eff_loadfadedpal_callnative gSpritePalette_AutumnGrass, FldEff_AutumnDandelion
+	field_eff_end
+
+gFieldEffectScript_JumpAutumnGrass::
+	field_eff_loadfadedpal_callnative gSpritePalette_GeneralFieldEffect1, FldEff_JumpTallGrass
 	field_eff_end

@@ -1563,3 +1563,34 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_AutumnDandelion = {
     .affineAnims = gDummySpriteAffineAnimTable,
     .callback = UpdateAutumnDandelionFieldEffect,
 };
+
+static const struct SpriteFrameImage sPicTable_JumpAutumnGrass[] = {
+    overworld_frame(gFieldEffectObjectPic_JumpAutumnGrass, 2, 1, 0),
+    overworld_frame(gFieldEffectObjectPic_JumpAutumnGrass, 2, 1, 1),
+    overworld_frame(gFieldEffectObjectPic_JumpAutumnGrass, 2, 1, 2),
+    overworld_frame(gFieldEffectObjectPic_JumpAutumnGrass, 2, 1, 3),
+};
+
+static const union AnimCmd sAnim_JumpAutumnGrass[] =
+{
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_FRAME(1, 8),
+    ANIMCMD_FRAME(2, 8),
+    ANIMCMD_FRAME(3, 8),
+    ANIMCMD_END,
+};
+
+static const union AnimCmd *const sAnimTable_JumpAutumnGrass[] =
+{
+    sAnim_JumpAutumnGrass,
+};
+
+const struct SpriteTemplate gFieldEffectObjectTemplate_JumpAutumnGrass = {
+    .tileTag = TAG_NONE,
+    .paletteTag = FLDEFF_PAL_TAG_GENERAL_1,
+    .oam = &gObjectEventBaseOam_16x8,
+    .anims = sAnimTable_JumpAutumnGrass,
+    .images = sPicTable_JumpAutumnGrass,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = UpdateJumpImpactEffect,
+};
